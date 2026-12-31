@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chatc_background">#0B1020</color>
+    <color name="chatc_primary">#5145D9</color>
+    <color name="chatc_white">#F8FAFC</color>
+</resources>

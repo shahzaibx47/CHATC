@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CHATC</string>
+    <string name="tagline">Connect. Chat. Communicate.</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_communities">Communities</string>
+    <string name="nav_updates">Updates</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="login">Log in</string>
+    <string name="register">Create account</string>
+    <string name="logout">Log out</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="phone">Phone number</string>
+    <string name="full_name">Full name</string>
+    <string name="username">Username</string>
+    <string name="about">About</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="remember_me">Remember me</string>
+    <string name="phone_login">Phone</string>
+    <string name="email_login">Email</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify">Verify</string>
+    <string name="resend_otp">Resend code</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="no_account">New to CHATC?</string>
+    <string name="terms_prefix">I agree to the</string>
+    <string name="terms">Terms of Service</string>
+    <string name="and">and</string>
+    <string name="privacy_policy">Privacy Policy</string>
+
+    <!-- Chats -->
+    <string name="search_chats">Search chats</string>
+    <string name="new_chat">New chat</string>
+    <string name="archived_chats">Archived</string>
+    <string name="no_chats_title">No conversations yet</string>
+    <string name="no_chats_message">Start a new chat with a contact or discover people on CHATC.</string>
+    <string name="type_message">Type a message</string>
+    <string name="record_voice_hint">Hold or tap to record</string>
+    <string name="recording">Recording</string>
+    <string name="online">online</string>
+    <string name="typing">typing…</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <!-- Calls -->
+    <string name="audio_call">Audio call</string>
+    <string name="video_call">Video call</string>
+    <string name="missed_call">Missed call</string>
+    <string name="incoming_call">Incoming call</string>
+    <string name="no_calls_title">No calls yet</string>
+    <string name="no_calls_message">Your audio and video call history will appear here.</string>
+
+    <!-- Communities -->
+    <string name="communities">Communities</string>
+    <string name="new_community">New community</string>
+    <string name="no_communities_title">No communities yet</string>
+    <string name="no_communities_message">Create a community for your club, class or organization and organize groups inside it.</string>
+
+    <!-- Updates -->
+    <string name="updates">Updates</string>
+    <string name="new_update">New update</string>
+    <string name="my_update">My update</string>
+    <string name="no_updates_title">No updates right now</string>
+    <string name="no_updates_message">Share a text, photo or video update that disappears after 24 hours.</string>
+    <string name="viewers">Viewers</string>
+    <string name="delete_update">Delete update</string>
+
+    <!-- Profile & settings -->
+    <string name="edit_profile">Edit profile</string>
+    <string name="settings">Settings</string>
+    <string name="privacy_security">Privacy &amp; Security</string>
+    <string name="notifications">Notifications</string>
+    <string name="appearance">Appearance</string>
+    <string name="storage_data">Storage &amp; Data</string>
+    <string name="blocked_users">Blocked users</string>
+    <string name="account">Account</string>
+    <string name="about_section">About</string>
+    <string name="about_app">About CHATC</string>
+    <string name="delete_account">Delete account</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="share_chatc">Share CHATC</string>
+    <string name="rate_chatc">Rate CHATC</string>
+    <string name="version">Version</string>
+
+    <!-- Groups -->
+    <string name="group_info">Group info</string>
+    <string name="new_group">New group</string>
+    <string name="members">Members</string>
+    <string name="admins">Admins</string>
+    <string name="add_members">Add members</string>
+    <string name="leave_group">Leave group</string>
+    <string name="delete_group">Delete group</string>
+    <string name="announcement">Announcement</string>
+    <string name="report">Report</string>
+    <string name="block">Block</string>
+    <string name="unblock">Unblock</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="send">Send</string>
+    <string name="retry">Retry</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="search">Search</string>
+    <string name="edit">Edit</string>
+    <string name="copy">Copy</string>
+    <string name="forward">Forward</string>
+    <string name="reply">Reply</string>
+    <string name="pin">Pin</string>
+    <string name="unpin">Unpin</string>
+    <string name="star">Star</string>
+    <string name="unstar">Unstar</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="clear_chat">Clear chat</string>
+    <string name="delete_chat">Delete chat</string>
+    <string name="mark_read">Mark as read</string>
+    <string name="reply_to_message">Reply to message</string>
+    <string name="editing_message">Editing message</string>
+    <string name="deleted_message">This message was deleted</string>
+    <string name="edited">edited</string>
+    <string name="forwarded">Forwarded</string>
+    <string name="pinned">Pinned</string>
+    <string name="you">You</string>
+    <string name="loading">Loading…</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="try_again">Try again</string>
+    <string name="offline_message">You are offline. Messages will be sent when connection returns.</string>
+    <string name="feature_needs_firebase">This feature needs the Firebase backend to be connected.</string>
+    <string name="not_implemented">Not available in this build yet.</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="no_results">No results found</string>
+</resources>
